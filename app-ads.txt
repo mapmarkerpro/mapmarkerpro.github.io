@@ -1,5 +1,4 @@
 google.com, pub-7706702954178087, DIRECT, f08c47fec0942fa0
-vungle.com, 6a61a8cbcdce03978802345c, DIRECT, c107d686becd2d77
 
 vungle.com,6a61a8cbcdce03978802345c,DIRECT,c107d686becd2d77
 33across.com,001Pg0000197KcKIAU,RESELLER,bbea06d9c4d2853c
